@@ -57,151 +57,154 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Regeneron](http://www.regeneron.com)** | **[Process Data Scientist](https://jobright.ai/jobs/info/6b3662a2d5e448a481eb7690?utm_campaign=Data%20Analysis&utm_source=1103)** | Limerick, County Limerick, Ireland | On Site | Dec 31 |
+| **[FanDuel](http://www.fanduel.com)** | **[Data Scientist (All Levels)](https://jobright.ai/jobs/info/6b1a06aba6d9897b41ee9419?utm_campaign=Data%20Analysis&utm_source=1103)** | Jersey City, NJ, United States | Hybrid | Dec 31 |
+| **[Amazon](https://amazon.com)** | **[Investigation Specialist I , Amazon Relay](https://jobright.ai/jobs/info/6aecaa53a9ea762a04090d09?utm_campaign=Data%20Analysis&utm_source=1103)** | Atlanta, GA, United States | On Site | Dec 31 |
 | **[Judi Health](https://www.judi.health)** | **[Analyst, Data Exchange - Claims Operations](https://jobright.ai/jobs/info/6a623a70f805ef6ff42317d4?utm_campaign=Data%20Analysis&utm_source=1103)** | Charlotte, NC, United States | Hybrid | Dec 31 |
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Clinical Research Assistant](https://jobright.ai/jobs/info/6b3437c0cf95b79b8de65cb7?utm_campaign=Data%20Analysis&utm_source=1103)** | Brookline, MA, United States | Hybrid | Dec 31 |
 | **[Cincinnati Children's](http://cincinnatichildrens.org)** | **[Bioinformatics Analyst](https://jobright.ai/jobs/info/6ac41266d9621c5b2839f871?utm_campaign=Data%20Analysis&utm_source=1103)** | United States | On Site | Dec 31 |
-| **[The Retail Odyssey Company](https://retailodyssey.com/)** | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa954de026ba79fd4b0?utm_campaign=Data%20Analysis&utm_source=1103)** | Hartford, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb3d57a28677af898a3?utm_campaign=Data%20Analysis&utm_source=1103)** | Milwaukee, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa954de026ba79fd4b1?utm_campaign=Data%20Analysis&utm_source=1103)** | Greensburg, IN, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae23c9935090aee653?utm_campaign=Data%20Analysis&utm_source=1103)** | North Las Vegas, NV, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb554de026ba79fd4cf?utm_campaign=Data%20Analysis&utm_source=1103)** | New Berlin, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efafdc2f7ffbf87d6e6e?utm_campaign=Data%20Analysis&utm_source=1103)** | North Las Vegas, NV, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb854de026ba79fd4d8?utm_campaign=Data%20Analysis&utm_source=1103)** | Pickett, Wisconsin, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb1d57a28677af89899?utm_campaign=Data%20Analysis&utm_source=1103)** | Burlington, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaedc2f7ffbf87d6e6d?utm_campaign=Data%20Analysis&utm_source=1103)** | Sullivan, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa9d91bf26d64d47684?utm_campaign=Data%20Analysis&utm_source=1103)** | Wilmington, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc354de026ba79fd4ed?utm_campaign=Data%20Analysis&utm_source=1103)** | Las Vegas, NV, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efad4aff1da020ca6a4a?utm_campaign=Data%20Analysis&utm_source=1103)** | Big Bend, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efacd91bf26d64d47688?utm_campaign=Data%20Analysis&utm_source=1103)** | Salem, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efbdd91bf26d64d476ab?utm_campaign=Data%20Analysis&utm_source=1103)** | Hebron, IL, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa7d57a28677af89889?utm_campaign=Data%20Analysis&utm_source=1103)** | Leesburg, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efbcd91bf26d64d476aa?utm_campaign=Data%20Analysis&utm_source=1103)** | Menomonee Falls, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaf23c9935090aee65d?utm_campaign=Data%20Analysis&utm_source=1103)** | Nipton, CA, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efac23c9935090aee64c?utm_campaign=Data%20Analysis&utm_source=1103)** | Campbellsport, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb3d57a28677af898a0?utm_campaign=Data%20Analysis&utm_source=1103)** | Iron Ridge, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb654de026ba79fd4d0?utm_campaign=Data%20Analysis&utm_source=1103)** | Boulder City, NV, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efbb23c9935090aee676?utm_campaign=Data%20Analysis&utm_source=1103)** | Greenville, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaf54de026ba79fd4c0?utm_campaign=Data%20Analysis&utm_source=1103)** | Lake Geneva, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb654de026ba79fd4d1?utm_campaign=Data%20Analysis&utm_source=1103)** | Menomonee Falls, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc154de026ba79fd4eb?utm_campaign=Data%20Analysis&utm_source=1103)** | New London, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb554de026ba79fd4ce?utm_campaign=Data%20Analysis&utm_source=1103)** | West Bend, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaf54de026ba79fd4bd?utm_campaign=Data%20Analysis&utm_source=1103)** | Poy Sippi, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb44aff1da020ca6a66?utm_campaign=Data%20Analysis&utm_source=1103)** | Watertown, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae23c9935090aee656?utm_campaign=Data%20Analysis&utm_source=1103)** | Waterford, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb854de026ba79fd4d7?utm_campaign=Data%20Analysis&utm_source=1103)** | Woodland, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa5dc2f7ffbf87d6e61?utm_campaign=Data%20Analysis&utm_source=1103)** | New Point, IN | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb3d57a28677af898a1?utm_campaign=Data%20Analysis&utm_source=1103)** | Mukwonago, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb5d57a28677af898a8?utm_campaign=Data%20Analysis&utm_source=1103)** | Las Vegas, NV, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae4aff1da020ca6a4d?utm_campaign=Data%20Analysis&utm_source=1103)** | Milroy, IN, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa9d57a28677af8988c?utm_campaign=Data%20Analysis&utm_source=1103)** | Willow Beach, AZ, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaddc2f7ffbf87d6e69?utm_campaign=Data%20Analysis&utm_source=1103)** | Indian Springs, NV, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efad4aff1da020ca6a48?utm_campaign=Data%20Analysis&utm_source=1103)** | Xenia, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb84aff1da020ca6a6d?utm_campaign=Data%20Analysis&utm_source=1103)** | Brookfield, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb3dc2f7ffbf87d6e77?utm_campaign=Data%20Analysis&utm_source=1103)** | Versailles, IN, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc3d57a28677af898cb?utm_campaign=Data%20Analysis&utm_source=1103)** | Coyote Springs, NV, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb8d91bf26d64d476a1?utm_campaign=Data%20Analysis&utm_source=1103)** | Fayetteville, Ohio, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb0d91bf26d64d47690?utm_campaign=Data%20Analysis&utm_source=1103)** | Kewaskum, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae23c9935090aee65b?utm_campaign=Data%20Analysis&utm_source=1103)** | Sunman, IN, United States | On Site | Dec 31 |
+| **[The Retail Odyssey Company](https://retailodyssey.com/)** | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb94aff1da020ca6a70?utm_campaign=Data%20Analysis&utm_source=1103)** | Weyauwega, WI, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efac4aff1da020ca6a46?utm_campaign=Data%20Analysis&utm_source=1103)** | Delafield, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efad54de026ba79fd4b9?utm_campaign=Data%20Analysis&utm_source=1103)** | Jamestown, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efadd91bf26d64d4768d?utm_campaign=Data%20Analysis&utm_source=1103)** | Dayton, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efab4aff1da020ca6a40?utm_campaign=Data%20Analysis&utm_source=1103)** | Cedarburg, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb14aff1da020ca6a55?utm_campaign=Data%20Analysis&utm_source=1103)** | Waynesville, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb44aff1da020ca6a67?utm_campaign=Data%20Analysis&utm_source=1103)** | Union Grove, Wisconsin, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efadd91bf26d64d4768b?utm_campaign=Data%20Analysis&utm_source=1103)** | Hillsboro, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb1d57a28677af89898?utm_campaign=Data%20Analysis&utm_source=1103)** | Waupaca, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb2d91bf26d64d47699?utm_campaign=Data%20Analysis&utm_source=1103)** | Laurel, IN, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb423c9935090aee66e?utm_campaign=Data%20Analysis&utm_source=1103)** | Waukesha, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb723c9935090aee670?utm_campaign=Data%20Analysis&utm_source=1103)** | Batesville, IN, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb1d57a28677af89897?utm_campaign=Data%20Analysis&utm_source=1103)** | Oshkosh, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f1322b2cc6cccfe7ef8e?utm_campaign=Data%20Analysis&utm_source=1103)** | South Vienna, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f12f253dbcd7bb02c5bf?utm_campaign=Data%20Analysis&utm_source=1103)** | West Liberty, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f12e253dbcd7bb02c5bb?utm_campaign=Data%20Analysis&utm_source=1103)** | Casstown, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f12ba1c613142a3bcc2a?utm_campaign=Data%20Analysis&utm_source=1103)** | Apache Junction, AZ, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f1264eb7c84abddb34a5?utm_campaign=Data%20Analysis&utm_source=1103)** | Bellefontaine, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f130241a73c892d4df31?utm_campaign=Data%20Analysis&utm_source=1103)** | Sacaton, AZ, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc254de026ba79fd4ec?utm_campaign=Data%20Analysis&utm_source=1103)** | Las Vegas, NV, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb4dc2f7ffbf87d6e78?utm_campaign=Data%20Analysis&utm_source=1103)** | Mukwonago, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb8dc2f7ffbf87d6e7d?utm_campaign=Data%20Analysis&utm_source=1103)** | Eagle, Wisconsin, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efac4aff1da020ca6a44?utm_campaign=Data%20Analysis&utm_source=1103)** | Oconomowoc, WI, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efbc23c9935090aee67b?utm_campaign=Data%20Analysis&utm_source=1103)** | Brookfield, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb3d91bf26d64d4769a?utm_campaign=Data%20Analysis&utm_source=1103)** | Dale, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb34aff1da020ca6a61?utm_campaign=Data%20Analysis&utm_source=1103)** | Bassett, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb823c9935090aee671?utm_campaign=Data%20Analysis&utm_source=1103)** | Butte Des Morts, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efe054de026ba79fd4ff?utm_campaign=Data%20Analysis&utm_source=1103)** | Midland, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb823c9935090aee673?utm_campaign=Data%20Analysis&utm_source=1103)** | Appleton, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb6d57a28677af898ab?utm_campaign=Data%20Analysis&utm_source=1103)** | Eagle, Wisconsin, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc0d91bf26d64d476ad?utm_campaign=Data%20Analysis&utm_source=1103)** | Milan, Indiana, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaf54de026ba79fd4c1?utm_campaign=Data%20Analysis&utm_source=1103)** | Lebanon, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc354de026ba79fd4ef?utm_campaign=Data%20Analysis&utm_source=1103)** | Sloan, NV, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb3d57a28677af898a2?utm_campaign=Data%20Analysis&utm_source=1103)** | Osgood, IN, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb6d57a28677af898ad?utm_campaign=Data%20Analysis&utm_source=1103)** | Henderson, NV, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efac23c9935090aee64a?utm_campaign=Data%20Analysis&utm_source=1103)** | New Vienna, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efbc23c9935090aee67a?utm_campaign=Data%20Analysis&utm_source=1103)** | Allenton, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb1d57a28677af89895?utm_campaign=Data%20Analysis&utm_source=1103)** | Pell Lake, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc2d91bf26d64d476b0?utm_campaign=Data%20Analysis&utm_source=1103)** | East Troy, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb7d91bf26d64d476a0?utm_campaign=Data%20Analysis&utm_source=1103)** | Milwaukee, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaf4aff1da020ca6a52?utm_campaign=Data%20Analysis&utm_source=1103)** | Kaukauna, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f135241a73c892d4df38?utm_campaign=Data%20Analysis&utm_source=1103)** | Springfield, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb2d91bf26d64d47696?utm_campaign=Data%20Analysis&utm_source=1103)** | Genesee Depot, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f15ea1c613142a3bcc58?utm_campaign=Data%20Analysis&utm_source=1103)** | Mesa, AZ, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa4d57a28677af89885?utm_campaign=Data%20Analysis&utm_source=1103)** | Ixonia, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaddc2f7ffbf87d6e68?utm_campaign=Data%20Analysis&utm_source=1103)** | Lake Mills, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efbadc2f7ffbf87d6e83?utm_campaign=Data%20Analysis&utm_source=1103)** | Jefferson, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaddc2f7ffbf87d6e6c?utm_campaign=Data%20Analysis&utm_source=1103)** | Washington Court House, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb54aff1da020ca6a68?utm_campaign=Data%20Analysis&utm_source=1103)** | Colgate, Wisconsin, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa954de026ba79fd4b2?utm_campaign=Data%20Analysis&utm_source=1103)** | Cal-Nev-Ari, NV, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb24aff1da020ca6a5e?utm_campaign=Data%20Analysis&utm_source=1103)** | West Harrison, IN, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb94aff1da020ca6a76?utm_campaign=Data%20Analysis&utm_source=1103)** | Mountain Pass, CA, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb854de026ba79fd4d9?utm_campaign=Data%20Analysis&utm_source=1103)** | Henderson, NV, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efacdc2f7ffbf87d6e67?utm_campaign=Data%20Analysis&utm_source=1103)** | Harrison, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efac4aff1da020ca6a45?utm_campaign=Data%20Analysis&utm_source=1103)** | Neenah, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb34aff1da020ca6a63?utm_campaign=Data%20Analysis&utm_source=1103)** | Omro, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa9dc2f7ffbf87d6e65?utm_campaign=Data%20Analysis&utm_source=1103)** | Clarksville, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efadd91bf26d64d4768d?utm_campaign=Data%20Analysis&utm_source=1103)** | Dayton, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efad54de026ba79fd4b9?utm_campaign=Data%20Analysis&utm_source=1103)** | Jamestown, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa7dc2f7ffbf87d6e62?utm_campaign=Data%20Analysis&utm_source=1103)** | Las Vegas, NV, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa6d57a28677af89887?utm_campaign=Data%20Analysis&utm_source=1103)** | Neenah, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa8d91bf26d64d47683?utm_campaign=Data%20Analysis&utm_source=1103)** | Dayton, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efab4aff1da020ca6a40?utm_campaign=Data%20Analysis&utm_source=1103)** | Cedarburg, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb14aff1da020ca6a55?utm_campaign=Data%20Analysis&utm_source=1103)** | Waynesville, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f14f4eb7c84abddb34e7?utm_campaign=Data%20Analysis&utm_source=1103)** | New Carlisle, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb1d57a28677af89897?utm_campaign=Data%20Analysis&utm_source=1103)** | Oshkosh, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb44aff1da020ca6a67?utm_campaign=Data%20Analysis&utm_source=1103)** | Union Grove, Wisconsin, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efadd91bf26d64d4768b?utm_campaign=Data%20Analysis&utm_source=1103)** | Hillsboro, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb723c9935090aee670?utm_campaign=Data%20Analysis&utm_source=1103)** | Batesville, IN, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb1d57a28677af89898?utm_campaign=Data%20Analysis&utm_source=1103)** | Waupaca, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa954de026ba79fd4b3?utm_campaign=Data%20Analysis&utm_source=1103)** | Jeffersonville, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb2d91bf26d64d47699?utm_campaign=Data%20Analysis&utm_source=1103)** | Laurel, IN, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb0dc2f7ffbf87d6e70?utm_campaign=Data%20Analysis&utm_source=1103)** | Port Washington, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f13b2b2cc6cccfe7efb8?utm_campaign=Data%20Analysis&utm_source=1103)** | Coolidge, AZ, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa923c9935090aee648?utm_campaign=Data%20Analysis&utm_source=1103)** | Fredonia, WI, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f15676ff64cd1eb52c3f?utm_campaign=Data%20Analysis&utm_source=1103)** | Mechanicsburg, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efad4aff1da020ca6a49?utm_campaign=Data%20Analysis&utm_source=1103)** | Hartford, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f161a1c613142a3bcc5b?utm_campaign=Data%20Analysis&utm_source=1103)** | Milford Center, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa4d57a28677af89885?utm_campaign=Data%20Analysis&utm_source=1103)** | Ixonia, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb94aff1da020ca6a73?utm_campaign=Data%20Analysis&utm_source=1103)** | Genesee Depot, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaddc2f7ffbf87d6e68?utm_campaign=Data%20Analysis&utm_source=1103)** | Lake Mills, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efbadc2f7ffbf87d6e83?utm_campaign=Data%20Analysis&utm_source=1103)** | Jefferson, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb54aff1da020ca6a69?utm_campaign=Data%20Analysis&utm_source=1103)** | Larsen, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb54aff1da020ca6a68?utm_campaign=Data%20Analysis&utm_source=1103)** | Colgate, Wisconsin, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa954de026ba79fd4b2?utm_campaign=Data%20Analysis&utm_source=1103)** | Cal-Nev-Ari, NV, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb854de026ba79fd4d9?utm_campaign=Data%20Analysis&utm_source=1103)** | Henderson, NV, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb24aff1da020ca6a5e?utm_campaign=Data%20Analysis&utm_source=1103)** | West Harrison, IN, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efacdc2f7ffbf87d6e67?utm_campaign=Data%20Analysis&utm_source=1103)** | Harrison, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f1484eb7c84abddb34dc?utm_campaign=Data%20Analysis&utm_source=1103)** | Urbana, OH, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efadd91bf26d64d4768a?utm_campaign=Data%20Analysis&utm_source=1103)** | Eden, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f142241a73c892d4df5f?utm_campaign=Data%20Analysis&utm_source=1103)** | Mingo, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f142253dbcd7bb02c604?utm_campaign=Data%20Analysis&utm_source=1103)** | Queen Creek, AZ, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f137253dbcd7bb02c5d8?utm_campaign=Data%20Analysis&utm_source=1103)** | Gilbert, AZ, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb0dc2f7ffbf87d6e70?utm_campaign=Data%20Analysis&utm_source=1103)** | Port Washington, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f15ea1c613142a3bcc58?utm_campaign=Data%20Analysis&utm_source=1103)** | Mesa, AZ, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efbc23c9935090aee67e?utm_campaign=Data%20Analysis&utm_source=1103)** | Blue Diamond, NV, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efacd91bf26d64d47689?utm_campaign=Data%20Analysis&utm_source=1103)** | Milwaukee, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb94aff1da020ca6a76?utm_campaign=Data%20Analysis&utm_source=1103)** | Mountain Pass, CA, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb7d57a28677af898b2?utm_campaign=Data%20Analysis&utm_source=1103)** | East Troy, WI, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efbbd57a28677af898c2?utm_campaign=Data%20Analysis&utm_source=1103)** | Sullivan, WI, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae4aff1da020ca6a4c?utm_campaign=Data%20Analysis&utm_source=1103)** | Hartland, WI, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb754de026ba79fd4d6?utm_campaign=Data%20Analysis&utm_source=1103)** | Clyman, WI, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb14aff1da020ca6a59?utm_campaign=Data%20Analysis&utm_source=1103)** | Oldenburg, Indiana, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efbc23c9935090aee67e?utm_campaign=Data%20Analysis&utm_source=1103)** | Blue Diamond, NV, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa7d91bf26d64d47682?utm_campaign=Data%20Analysis&utm_source=1103)** | Fremont, Wisconsin, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa9d57a28677af8988b?utm_campaign=Data%20Analysis&utm_source=1103)** | Morrow, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f14f4eb7c84abddb34e7?utm_campaign=Data%20Analysis&utm_source=1103)** | New Carlisle, OH, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f160a1c613142a3bcc59?utm_campaign=Data%20Analysis&utm_source=1103)** | Chandler, AZ, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f1484eb7c84abddb34dc?utm_campaign=Data%20Analysis&utm_source=1103)** | Urbana, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f13b2b2cc6cccfe7efb8?utm_campaign=Data%20Analysis&utm_source=1103)** | Coolidge, AZ, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f130241a73c892d4df31?utm_campaign=Data%20Analysis&utm_source=1103)** | Sacaton, AZ, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f14d253dbcd7bb02c609?utm_campaign=Data%20Analysis&utm_source=1103)** | Rosewood, Ohio, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f13c4eb7c84abddb34c6?utm_campaign=Data%20Analysis&utm_source=1103)** | Yellow Springs, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f139a1c613142a3bcc3c?utm_campaign=Data%20Analysis&utm_source=1103)** | New River, AZ, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f142241a73c892d4df5f?utm_campaign=Data%20Analysis&utm_source=1103)** | Mingo, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb7d91bf26d64d476a0?utm_campaign=Data%20Analysis&utm_source=1103)** | Milwaukee, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa9d57a28677af8988c?utm_campaign=Data%20Analysis&utm_source=1103)** | Willow Beach, AZ, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc2d91bf26d64d476b0?utm_campaign=Data%20Analysis&utm_source=1103)** | East Troy, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb6d91bf26d64d4769d?utm_campaign=Data%20Analysis&utm_source=1103)** | Sherwood, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae23c9935090aee655?utm_campaign=Data%20Analysis&utm_source=1103)** | Thiensville, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb4d57a28677af898a4?utm_campaign=Data%20Analysis&utm_source=1103)** | Big Bend, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaddc2f7ffbf87d6e6c?utm_campaign=Data%20Analysis&utm_source=1103)** | Washington Court House, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae23c9935090aee65b?utm_campaign=Data%20Analysis&utm_source=1103)** | Sunman, IN, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaf4aff1da020ca6a52?utm_campaign=Data%20Analysis&utm_source=1103)** | Kaukauna, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb554de026ba79fd4ce?utm_campaign=Data%20Analysis&utm_source=1103)** | West Bend, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaf54de026ba79fd4bd?utm_campaign=Data%20Analysis&utm_source=1103)** | Poy Sippi, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb44aff1da020ca6a66?utm_campaign=Data%20Analysis&utm_source=1103)** | Watertown, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f12ba1c613142a3bcc2a?utm_campaign=Data%20Analysis&utm_source=1103)** | Apache Junction, AZ, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efad23c9935090aee652?utm_campaign=Data%20Analysis&utm_source=1103)** | Wilmington, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae23c9935090aee656?utm_campaign=Data%20Analysis&utm_source=1103)** | Waterford, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa4dc2f7ffbf87d6e60?utm_campaign=Data%20Analysis&utm_source=1103)** | Menomonee Falls, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb854de026ba79fd4d7?utm_campaign=Data%20Analysis&utm_source=1103)** | Woodland, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa5dc2f7ffbf87d6e61?utm_campaign=Data%20Analysis&utm_source=1103)** | New Point, IN | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb1d57a28677af89895?utm_campaign=Data%20Analysis&utm_source=1103)** | Pell Lake, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb3d57a28677af898a1?utm_campaign=Data%20Analysis&utm_source=1103)** | Mukwonago, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae4aff1da020ca6a4d?utm_campaign=Data%20Analysis&utm_source=1103)** | Milroy, IN, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaddc2f7ffbf87d6e69?utm_campaign=Data%20Analysis&utm_source=1103)** | Indian Springs, NV, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efad4aff1da020ca6a48?utm_campaign=Data%20Analysis&utm_source=1103)** | Xenia, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f15ca1c613142a3bcc57?utm_campaign=Data%20Analysis&utm_source=1103)** | Florence, AZ, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae23c9935090aee659?utm_campaign=Data%20Analysis&utm_source=1103)** | Lomira, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa94aff1da020ca6a3f?utm_campaign=Data%20Analysis&utm_source=1103)** | Elkhorn, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb3dc2f7ffbf87d6e77?utm_campaign=Data%20Analysis&utm_source=1103)** | Versailles, IN, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f135241a73c892d4df38?utm_campaign=Data%20Analysis&utm_source=1103)** | Springfield, OH, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f14d4eb7c84abddb34e4?utm_campaign=Data%20Analysis&utm_source=1103)** | Saint Paris, OH, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f14976ff64cd1eb52c23?utm_campaign=Data%20Analysis&utm_source=1103)** | Quincy, OH, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f14b4eb7c84abddb34e1?utm_campaign=Data%20Analysis&utm_source=1103)** | Middleburg, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f161a1c613142a3bcc5b?utm_campaign=Data%20Analysis&utm_source=1103)** | Milford Center, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb54aff1da020ca6a69?utm_campaign=Data%20Analysis&utm_source=1103)** | Larsen, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f15ca1c613142a3bcc57?utm_campaign=Data%20Analysis&utm_source=1103)** | Florence, AZ, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae23c9935090aee654?utm_campaign=Data%20Analysis&utm_source=1103)** | Cedarville, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb254de026ba79fd4c4?utm_campaign=Data%20Analysis&utm_source=1103)** | Waterford, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc2d91bf26d64d476af?utm_campaign=Data%20Analysis&utm_source=1103)** | Reesville, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc0d57a28677af898c8?utm_campaign=Data%20Analysis&utm_source=1103)** | Bear Creek, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f14d253dbcd7bb02c609?utm_campaign=Data%20Analysis&utm_source=1103)** | Rosewood, Ohio, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa94aff1da020ca6a3f?utm_campaign=Data%20Analysis&utm_source=1103)** | Elkhorn, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb6d91bf26d64d4769d?utm_campaign=Data%20Analysis&utm_source=1103)** | Sherwood, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae23c9935090aee659?utm_campaign=Data%20Analysis&utm_source=1103)** | Lomira, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae23c9935090aee655?utm_campaign=Data%20Analysis&utm_source=1103)** | Thiensville, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa8d91bf26d64d47683?utm_campaign=Data%20Analysis&utm_source=1103)** | Dayton, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb4d57a28677af898a4?utm_campaign=Data%20Analysis&utm_source=1103)** | Big Bend, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb2d57a28677af8989d?utm_campaign=Data%20Analysis&utm_source=1103)** | Delafield, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc24aff1da020ca6a80?utm_campaign=Data%20Analysis&utm_source=1103)** | Spring Grove, IL, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb6d57a28677af898aa?utm_campaign=Data%20Analysis&utm_source=1103)** | Neosho, WI, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb2d91bf26d64d47698?utm_campaign=Data%20Analysis&utm_source=1103)** | Waukesha, WI, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb454de026ba79fd4cb?utm_campaign=Data%20Analysis&utm_source=1103)** | Palmyra, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa954de026ba79fd4b3?utm_campaign=Data%20Analysis&utm_source=1103)** | Jeffersonville, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb34aff1da020ca6a63?utm_campaign=Data%20Analysis&utm_source=1103)** | Omro, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb94aff1da020ca6a70?utm_campaign=Data%20Analysis&utm_source=1103)** | Weyauwega, WI, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f139a1c613142a3bcc3c?utm_campaign=Data%20Analysis&utm_source=1103)** | New River, AZ, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa9dc2f7ffbf87d6e65?utm_campaign=Data%20Analysis&utm_source=1103)** | Clarksville, OH, United States | On Site | Dec 31 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f13c4eb7c84abddb34c6?utm_campaign=Data%20Analysis&utm_source=1103)** | Yellow Springs, OH, United States | On Site | Dec 31 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb5d57a28677af898a9?utm_campaign=Data%20Analysis&utm_source=1103)** | Lynchburg, Ohio, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc24aff1da020ca6a80?utm_campaign=Data%20Analysis&utm_source=1103)** | Spring Grove, IL, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb2d57a28677af8989d?utm_campaign=Data%20Analysis&utm_source=1103)** | Delafield, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae23c9935090aee654?utm_campaign=Data%20Analysis&utm_source=1103)** | Cedarville, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb254de026ba79fd4c4?utm_campaign=Data%20Analysis&utm_source=1103)** | Waterford, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f1264eb7c84abddb34a5?utm_campaign=Data%20Analysis&utm_source=1103)** | Bellefontaine, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc2d91bf26d64d476af?utm_campaign=Data%20Analysis&utm_source=1103)** | Reesville, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc0d57a28677af898c8?utm_campaign=Data%20Analysis&utm_source=1103)** | Bear Creek, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb84aff1da020ca6a6d?utm_campaign=Data%20Analysis&utm_source=1103)** | Brookfield, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f12e253dbcd7bb02c5bb?utm_campaign=Data%20Analysis&utm_source=1103)** | Casstown, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc3d57a28677af898cb?utm_campaign=Data%20Analysis&utm_source=1103)** | Coyote Springs, NV, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efe054de026ba79fd4ff?utm_campaign=Data%20Analysis&utm_source=1103)** | Midland, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc154de026ba79fd4eb?utm_campaign=Data%20Analysis&utm_source=1103)** | New London, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb654de026ba79fd4d0?utm_campaign=Data%20Analysis&utm_source=1103)** | Boulder City, NV, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb8d91bf26d64d476a1?utm_campaign=Data%20Analysis&utm_source=1103)** | Fayetteville, Ohio, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efad4aff1da020ca6a4a?utm_campaign=Data%20Analysis&utm_source=1103)** | Big Bend, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb0d91bf26d64d47690?utm_campaign=Data%20Analysis&utm_source=1103)** | Kewaskum, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f12f253dbcd7bb02c5bf?utm_campaign=Data%20Analysis&utm_source=1103)** | West Liberty, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb423c9935090aee66e?utm_campaign=Data%20Analysis&utm_source=1103)** | Waukesha, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb3d91bf26d64d4769a?utm_campaign=Data%20Analysis&utm_source=1103)** | Dale, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb34aff1da020ca6a61?utm_campaign=Data%20Analysis&utm_source=1103)** | Bassett, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb823c9935090aee671?utm_campaign=Data%20Analysis&utm_source=1103)** | Butte Des Morts, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb823c9935090aee673?utm_campaign=Data%20Analysis&utm_source=1103)** | Appleton, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaf23c9935090aee65d?utm_campaign=Data%20Analysis&utm_source=1103)** | Nipton, CA, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc0d91bf26d64d476ad?utm_campaign=Data%20Analysis&utm_source=1103)** | Milan, Indiana, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaf54de026ba79fd4c1?utm_campaign=Data%20Analysis&utm_source=1103)** | Lebanon, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efc354de026ba79fd4ef?utm_campaign=Data%20Analysis&utm_source=1103)** | Sloan, NV, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb3d57a28677af898a2?utm_campaign=Data%20Analysis&utm_source=1103)** | Osgood, IN, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f1322b2cc6cccfe7ef8e?utm_campaign=Data%20Analysis&utm_source=1103)** | South Vienna, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f142253dbcd7bb02c604?utm_campaign=Data%20Analysis&utm_source=1103)** | Queen Creek, AZ, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb6d57a28677af898ad?utm_campaign=Data%20Analysis&utm_source=1103)** | Henderson, NV, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efac23c9935090aee64a?utm_campaign=Data%20Analysis&utm_source=1103)** | New Vienna, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efbc23c9935090aee67a?utm_campaign=Data%20Analysis&utm_source=1103)** | Allenton, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efac23c9935090aee64c?utm_campaign=Data%20Analysis&utm_source=1103)** | Campbellsport, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb3d57a28677af898a0?utm_campaign=Data%20Analysis&utm_source=1103)** | Iron Ridge, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efbcd91bf26d64d476aa?utm_campaign=Data%20Analysis&utm_source=1103)** | Menomonee Falls, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaedc2f7ffbf87d6e6d?utm_campaign=Data%20Analysis&utm_source=1103)** | Sullivan, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaf54de026ba79fd4c0?utm_campaign=Data%20Analysis&utm_source=1103)** | Lake Geneva, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efbb23c9935090aee676?utm_campaign=Data%20Analysis&utm_source=1103)** | Greenville, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa954de026ba79fd4b1?utm_campaign=Data%20Analysis&utm_source=1103)** | Greensburg, IN, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae23c9935090aee653?utm_campaign=Data%20Analysis&utm_source=1103)** | North Las Vegas, NV, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb554de026ba79fd4cf?utm_campaign=Data%20Analysis&utm_source=1103)** | New Berlin, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb854de026ba79fd4d8?utm_campaign=Data%20Analysis&utm_source=1103)** | Pickett, Wisconsin, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb1d57a28677af89899?utm_campaign=Data%20Analysis&utm_source=1103)** | Burlington, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efafdc2f7ffbf87d6e6e?utm_campaign=Data%20Analysis&utm_source=1103)** | North Las Vegas, NV, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b32f137253dbcd7bb02c5d8?utm_campaign=Data%20Analysis&utm_source=1103)** | Gilbert, AZ, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efacd91bf26d64d47688?utm_campaign=Data%20Analysis&utm_source=1103)** | Salem, WI, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa7d57a28677af89889?utm_campaign=Data%20Analysis&utm_source=1103)** | Leesburg, OH, United States | On Site | Dec 31 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efbdd91bf26d64d476ab?utm_campaign=Data%20Analysis&utm_source=1103)** | Hebron, IL, United States | On Site | Dec 31 |
 | **[Invenergy](https://invenergy.com)** | **[Analyst, Geospatial (GIS)](https://jobright.ai/jobs/info/6afcca01e8a9612f4e0db926?utm_campaign=Data%20Analysis&utm_source=1103)** | Denver, CO, United States | Hybrid | Dec 31 |
 | **[Intercom](https://www.intercom.com/)** | **[GTM Data Scientist](https://jobright.ai/jobs/info/6afdc4acf3e7976cc6108720?utm_campaign=Data%20Analysis&utm_source=1103)** | San Francisco, CA, United States | Hybrid | Dec 31 |
 | **[Venmo](http://venmo.com)** | **[Data Scientist - Payments Risk Management & Data analytics](https://jobright.ai/jobs/info/6aaa07e828e24cb38513df9c?utm_campaign=Data%20Analysis&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 31 |
@@ -209,7 +212,7 @@ For a complete list, click the following sortable link below:
 | **[Prudential Financial](http://www.prudential.com)** | **[PGIM Real Estate – Analyst/Associate, Data Analytics & Governance](https://jobright.ai/jobs/info/6af5df3179862a378dcee5ba?utm_campaign=Data%20Analysis&utm_source=1103)** | Newark, NJ, United States | Hybrid | Dec 31 |
 | **[Booz Allen Hamilton](http://www.boozallen.com)** | **[Open-Source Research Analyst, Junior](https://jobright.ai/jobs/info/6b3625442b2a00ec06fcbc9d?utm_campaign=Data%20Analysis&utm_source=1103)** | McLean, VA, United States | On Site | Dec 31 |
 | ↳ | **[University, Data Scientist](https://jobright.ai/jobs/info/6afca114e8a9612f4e0d9f1f?utm_campaign=Data%20Analysis&utm_source=1103)** | Washington, DC, United States | On Site | Dec 31 |
-| ↳ | **[Data Scientist](https://jobright.ai/jobs/info/6b264f346b78cb63837099be?utm_campaign=Data%20Analysis&utm_source=1103)** | Fort Meade, MD, United States | On Site | Dec 31 |
+| ↳ | **[Data Scientist](https://jobright.ai/jobs/info/6b264f4f14df4cb6e63c8edf?utm_campaign=Data%20Analysis&utm_source=1103)** | Fort Meade, MD, United States | On Site | Dec 31 |
 | **[Hasbro](https://shop.hasbro.com)** | **[Analyst, Data Governance - Process & Supply Chain](https://jobright.ai/jobs/info/6b2320ead650a1260a42afef?utm_campaign=Data%20Analysis&utm_source=1103)** | Boston, MA, United States | Hybrid | Dec 31 |
 | **[Torentify](https://torentify.com/)** | **[Data Analyst](https://jobright.ai/jobs/info/6b35f2d423c9935090aee774?utm_campaign=Data%20Analysis&utm_source=1103)** | New York, NY, United States | Remote | Dec 30 |
 | **[Gesa Credit Union](https://www.gesa.com)** | **[Data Analyst I](https://jobright.ai/jobs/info/6b35c49fdc2f7ffbf87d6a9b?utm_campaign=Data%20Analysis&utm_source=1103)** | Spokane Valley, WA, United States | On Site | Dec 30 |
@@ -218,8 +221,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efba4aff1da020ca6a78?utm_campaign=Data%20Analysis&utm_source=1103)** | Cambridge, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb9d57a28677af898bc?utm_campaign=Data%20Analysis&utm_source=1103)** | Hathorne, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb94aff1da020ca6a75?utm_campaign=Data%20Analysis&utm_source=1103)** | Brighton, MA, United States | On Site | Dec 30 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb8d57a28677af898b9?utm_campaign=Data%20Analysis&utm_source=1103)** | Braintree, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb854de026ba79fd4da?utm_campaign=Data%20Analysis&utm_source=1103)** | Easton, Massachusetts, United States | On Site | Dec 30 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb8d57a28677af898b9?utm_campaign=Data%20Analysis&utm_source=1103)** | Braintree, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb7d57a28677af898b1?utm_campaign=Data%20Analysis&utm_source=1103)** | Randolph, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb654de026ba79fd4d3?utm_campaign=Data%20Analysis&utm_source=1103)** | Acton, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb6d91bf26d64d4769c?utm_campaign=Data%20Analysis&utm_source=1103)** | Quincy, MA, United States | On Site | Dec 30 |
@@ -227,21 +230,21 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb4dc2f7ffbf87d6e7a?utm_campaign=Data%20Analysis&utm_source=1103)** | Accord, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb44aff1da020ca6a64?utm_campaign=Data%20Analysis&utm_source=1103)** | Boston, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb3d57a28677af8989f?utm_campaign=Data%20Analysis&utm_source=1103)** | Marshfield, MA, United States | On Site | Dec 30 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb2d57a28677af8989c?utm_campaign=Data%20Analysis&utm_source=1103)** | Andover, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb2d91bf26d64d47697?utm_campaign=Data%20Analysis&utm_source=1103)** | Billerica, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb2d57a28677af8989b?utm_campaign=Data%20Analysis&utm_source=1103)** | Pembroke, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb2d57a28677af8989e?utm_campaign=Data%20Analysis&utm_source=1103)** | Middleborough, Massachusetts, United States | On Site | Dec 30 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb1d57a28677af8989a?utm_campaign=Data%20Analysis&utm_source=1103)** | Scituate, MA, United States | On Site | Dec 30 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb2d57a28677af8989c?utm_campaign=Data%20Analysis&utm_source=1103)** | Andover, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb1dc2f7ffbf87d6e76?utm_campaign=Data%20Analysis&utm_source=1103)** | Mountlake Terrace, WA, United States | On Site | Dec 30 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efb1d57a28677af8989a?utm_campaign=Data%20Analysis&utm_source=1103)** | Scituate, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaf4aff1da020ca6a50?utm_campaign=Data%20Analysis&utm_source=1103)** | Nahant, MA, United States | On Site | Dec 30 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaed91bf26d64d4768e?utm_campaign=Data%20Analysis&utm_source=1103)** | Rockland, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae4aff1da020ca6a4e?utm_campaign=Data%20Analysis&utm_source=1103)** | Kingston, MA, United States | On Site | Dec 30 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae23c9935090aee657?utm_campaign=Data%20Analysis&utm_source=1103)** | Plymouth, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae4aff1da020ca6a4b?utm_campaign=Data%20Analysis&utm_source=1103)** | Woburn, MA, United States | On Site | Dec 30 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaed91bf26d64d4768e?utm_campaign=Data%20Analysis&utm_source=1103)** | Rockland, MA, United States | On Site | Dec 30 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efae23c9935090aee657?utm_campaign=Data%20Analysis&utm_source=1103)** | Plymouth, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efad23c9935090aee650?utm_campaign=Data%20Analysis&utm_source=1103)** | Brockton, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efad23c9935090aee64e?utm_campaign=Data%20Analysis&utm_source=1103)** | Carver, MA, United States | On Site | Dec 30 |
-| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaddc2f7ffbf87d6e6a?utm_campaign=Data%20Analysis&utm_source=1103)** | Peabody, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efad23c9935090aee651?utm_campaign=Data%20Analysis&utm_source=1103)** | Malden, MA, United States | On Site | Dec 30 |
+| ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efaddc2f7ffbf87d6e6a?utm_campaign=Data%20Analysis&utm_source=1103)** | Peabody, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efacd57a28677af89892?utm_campaign=Data%20Analysis&utm_source=1103)** | Hanson, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efab54de026ba79fd4b4?utm_campaign=Data%20Analysis&utm_source=1103)** | Weston, MA, United States | On Site | Dec 30 |
 | ↳ | **[Retail Data Collector](https://jobright.ai/jobs/info/6b35efa84aff1da020ca6a3e?utm_campaign=Data%20Analysis&utm_source=1103)** | Bridgewater, MA, United States | On Site | Dec 30 |
@@ -251,14 +254,15 @@ For a complete list, click the following sortable link below:
 | **[Headlands Research](https://www.headlandsresearch.com/)** | **[Research Assistant](https://jobright.ai/jobs/info/6b2af6fdfa9450e2fd07d782?utm_campaign=Data%20Analysis&utm_source=1103)** | Maplewood, MN, United States | On Site | Dec 30 |
 | **[State of Nebraska](https://www.nebraska.gov/)** | **[DHHS Data Processing Team Lead](https://jobright.ai/jobs/info/6b35644ad57a28677af87d67?utm_campaign=Data%20Analysis&utm_source=1103)** | Lincoln, NE, United States | On Site | Dec 30 |
 | **[Province Firm](https://www.provincefirm.com)** | **[Data Analyst - Restructuring](https://jobright.ai/jobs/info/6b3577cd4c09c305ccd932bd?utm_campaign=Data%20Analysis&utm_source=1103)** | Encino, CA, United States | Hybrid | Dec 30 |
+| **[Booz Allen Hamilton](http://www.boozallen.com)** | **[Data Scientist](https://jobright.ai/jobs/info/6b3666222b2a00ec06fcc395?utm_campaign=Data%20Analysis&utm_source=1103)** | Langley AFB, VA, United States | On Site | Dec 30 |
 | **[NielsenIQ](https://nielseniq.com)** | **[Insights Analyst](https://jobright.ai/jobs/info/6b3527404c09c305ccd9147c?utm_campaign=Data%20Analysis&utm_source=1103)** | Ohio, United States | Remote | Dec 30 |
 | **[Virginia Office of the Attorney General](https://www.oag.state.va.us)** | **[Investigative Analyst, Medicaid Fraud Control Unit](https://jobright.ai/jobs/info/6b3594444c09c305ccd93c0a?utm_campaign=Data%20Analysis&utm_source=1103)** | Richmond, VA, United States | Hybrid | Dec 30 |
 | **[Ascension](https://healthcare.ascension.org)** | **[Oncology Data Specialist](https://jobright.ai/jobs/info/6b35742423c9935090aed079?utm_campaign=Data%20Analysis&utm_source=1103)** | Saint Louis, MO, United States | Remote | Dec 30 |
 | **[Leaf Home](https://www.leafhome.com/)** | **[Associate Data Scientist](https://jobright.ai/jobs/info/6ab2a9a030340229a322ed36?utm_campaign=Data%20Analysis&utm_source=1103)** | United States | Remote | Dec 30 |
 | **[Acosta](http://www.acosta.com/Home.aspx)** | **[Client Data Analyst I](https://jobright.ai/jobs/info/6b2459ba4f423626a864e850?utm_campaign=Data%20Analysis&utm_source=1103)** | Bentonville, AR, United States | Hybrid | Dec 30 |
-| **[Procter & Gamble](https://us.pg.com)** | **[Analytics & Insights Advanced Analytics Manager](https://jobright.ai/jobs/info/6ac39b31d9621c5b2839cf28?utm_campaign=Data%20Analysis&utm_source=1103)** | Cincinnati, OH, United States | On Site | Dec 30 |
-| ↳ | **[Analytics & Insights Advanced Analytics Manager](https://jobright.ai/jobs/info/6ab10f3ff9692ca98b047bbd?utm_campaign=Data%20Analysis&utm_source=1103)** | Cincinnati, OH, United States | On Site | Dec 30 |
+| **[Procter & Gamble](https://us.pg.com)** | **[Analytics & Insights Advanced Analytics Manager](https://jobright.ai/jobs/info/6ae8a75403f4a1104b254dea?utm_campaign=Data%20Analysis&utm_source=1103)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | ↳ | **[Analytics & Insights Advanced Analytics Manager](https://jobright.ai/jobs/info/6a9eb50da7ba386c5d6734ec?utm_campaign=Data%20Analysis&utm_source=1103)** | Cincinnati, OH, United States | On Site | Dec 30 |
+| ↳ | **[Analytics & Insights Advanced Analytics Manager](https://jobright.ai/jobs/info/6ab10f3ff9692ca98b047bbd?utm_campaign=Data%20Analysis&utm_source=1103)** | Cincinnati, OH, United States | On Site | Dec 30 |
 | **[Mission Technologies, a division of HII](https://tsd.huntingtoningalls.com/)** | **[All Source Intelligence Analyst (Intelligence Analyst 2-5) - 31153](https://jobright.ai/jobs/info/6b35763fdc2f7ffbf87d5951?utm_campaign=Data%20Analysis&utm_source=1103)** | Washington, DC, United States | On Site | Dec 30 |
 | **[Procter & Gamble](https://us.pg.com)** | **[Analytics & Insights Advanced Analytics Manager](https://jobright.ai/jobs/info/6aa83dc32ed333b4ea5ce15a?utm_campaign=Data%20Analysis&utm_source=1103)** | Boston, MA, United States | On Site | Dec 30 |
 | **[DISH TV](https://www.dish.com)** | **[Data Analyst I](https://jobright.ai/jobs/info/6b1320ab1d0a5ca530b40f17?utm_campaign=Data%20Analysis&utm_source=1103)** | Englewood, CO, United States | On Site | Dec 30 |
@@ -319,13 +323,13 @@ For a complete list, click the following sortable link below:
 | **[Merck](http://www.merck.com)** | **[Associate Scientist, Post Doc Fellow- Epidemiology](https://jobright.ai/jobs/info/6b31b0a4241a73c892d46b96?utm_campaign=Data%20Analysis&utm_source=1103)** | West Point, Pennsylvania, United States | Hybrid | Dec 27 |
 | **[SHI International Corp.](http://www.shi.com)** | **[PubSec Contract Reporting Analyst](https://jobright.ai/jobs/info/6af77be4c7349029d70964da?utm_campaign=Data%20Analysis&utm_source=1103)** | Somerset, NJ, United States | On Site | Dec 27 |
 | **[StepStone Group](https://www.stepstonegroup.com)** | **[Junior Analyst - Client Services](https://jobright.ai/jobs/info/6af77f77d0eefb7d11b8d380?utm_campaign=Data%20Analysis&utm_source=1103)** | Cleveland, OH, United States | On Site | Dec 27 |
-| **[Knowesis Inc.](http://www.knowesis-inc.com/)** | **[Data Scientist I](https://jobright.ai/jobs/info/6b05fb01460ce5352ae3d35e?utm_campaign=Data%20Analysis&utm_source=1103)** | Hurlburt Field, FL, United States | On Site | Dec 27 |
-| ↳ | **[Data Scientist I](https://jobright.ai/jobs/info/6ad1210c256e49282e652e62?utm_campaign=Data%20Analysis&utm_source=1103)** | Alexandria, VA, United States | On Site | Dec 27 |
+| **[Knowesis Inc.](http://www.knowesis-inc.com/)** | **[Data Scientist I](https://jobright.ai/jobs/info/6ad1254fae21edea94fd40b1?utm_campaign=Data%20Analysis&utm_source=1103)** | Alexandria, VA, United States | On Site | Dec 27 |
+| ↳ | **[Data Scientist I](https://jobright.ai/jobs/info/6b12633eceef8eadd2d74504?utm_campaign=Data%20Analysis&utm_source=1103)** | Hurlburt Field, FL, United States | On Site | Dec 27 |
 | **[HCA Healthcare](https://hcahealthcare.com/)** | **[Technical Analyst Resident](https://jobright.ai/jobs/info/6b32469b253dbcd7bb025c2b?utm_campaign=Data%20Analysis&utm_source=1103)** | Webster, TX, United States | On Site | Dec 27 |
-| **[Northwestern University](https://www.northwestern.edu)** | **[Empirical Research Fellows](https://jobright.ai/jobs/info/6abdaf2f4ac55253f5d5e9c5?utm_campaign=Data%20Analysis&utm_source=1103)** | Evanston, IL, United States | On Site | Dec 27 |
-| ↳ | **[Empirical Research Fellow](https://jobright.ai/jobs/info/6ad16fbb3d3a5aa909b3a716?utm_campaign=Data%20Analysis&utm_source=1103)** | Evanston, IL, United States | On Site | Dec 27 |
+| **[Northwestern University](https://www.northwestern.edu)** | **[Empirical Research Fellow](https://jobright.ai/jobs/info/6ad16fbb3d3a5aa909b3a716?utm_campaign=Data%20Analysis&utm_source=1103)** | Evanston, IL, United States | On Site | Dec 27 |
+| ↳ | **[Empirical Research Fellows](https://jobright.ai/jobs/info/6abdaf2f4ac55253f5d5e9c5?utm_campaign=Data%20Analysis&utm_source=1103)** | Evanston, IL, United States | On Site | Dec 27 |
 | ↳ | **[Empirical Research Fellow](https://jobright.ai/jobs/info/6abdaf2c064da25272dfed3c?utm_campaign=Data%20Analysis&utm_source=1103)** | Evanston, IL, United States | On Site | Dec 27 |
-| **[State Street](https://www.statestreet.com/)** | **[Enterprise Transformation (Value Assurance), Analyst - Officer](https://jobright.ai/jobs/info/6b04e0e52d88b678f117a5c1?utm_campaign=Data%20Analysis&utm_source=1103)** | Boston, MA, United States | On Site | Dec 27 |
+| **[State Street](https://www.statestreet.com/)** | **[Enterprise Transformation (Value Assurance), Analyst - Officer](https://jobright.ai/jobs/info/6b1198471ea92104b5f82773?utm_campaign=Data%20Analysis&utm_source=1103)** | Boston, MA, United States | On Site | Dec 27 |
 | **[Tekmerion Capital Management, LP](https://tekmerioncapital.com)** | **[Data Analyst](https://jobright.ai/jobs/info/6a88c5a6e8b6601d12908a6b?utm_campaign=Data%20Analysis&utm_source=1103)** | New York, NY, United States | On Site | Dec 27 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Project Analyst, All-Source Intelligence Investigations](https://jobright.ai/jobs/info/6b2c7f35b9c5ea21ace0db76?utm_campaign=Data%20Analysis&utm_source=1103)** | El Segundo, CA, United States | On Site | Dec 27 |
 | **[Five Rings](https://fiverings.com)** | **[Campus Full Time 2027 - Quantitative Trader](https://jobright.ai/jobs/info/6a5677d710c4d945d8649c14?utm_campaign=Data%20Analysis&utm_source=1103)** | New York, NY, United States | On Site | Dec 26 |
@@ -356,6 +360,4 @@ For a complete list, click the following sortable link below:
 | **[CenExel](http://www.CenExelresearch.com)** | **[Research Assistant I](https://jobright.ai/jobs/info/6b2c0a6f3e6a59afa76cae73?utm_campaign=Data%20Analysis&utm_source=1103)** | Los Alamitos, CA, United States | On Site | Dec 24 |
 | **[Headlands Research](https://www.headlandsresearch.com/)** | **[Research Assistant](https://jobright.ai/jobs/info/6b1aec96e958dcd034885d9b?utm_campaign=Data%20Analysis&utm_source=1103)** | Bellingham, WA, United States | On Site | Dec 24 |
 | **[California Correctional Health Care Services](https://cchcs.ca.gov)** | **[ANALYST II](https://jobright.ai/jobs/info/6b2c6ac3a09435ffa5772a6b?utm_campaign=Data%20Analysis&utm_source=1103)** | Redding, CA, United States | On Site | Dec 24 |
-| ↳ | **[Analyst II](https://jobright.ai/jobs/info/6b2da010baa602310700d340?utm_campaign=Data%20Analysis&utm_source=1103)** | Sacramento County, United States | Hybrid | Dec 24 |
-| ↳ | **[Analyst II](https://jobright.ai/jobs/info/6b2da00e1edfd7030e5f4a61?utm_campaign=Data%20Analysis&utm_source=1103)** | Sacramento County, United States | Hybrid | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
